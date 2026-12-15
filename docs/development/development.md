@@ -29,6 +29,6 @@ Please [read carefully our license][license] and ask us if you have any question
 [update]: update-jitsi-lib.md
 [update-api-platform]: update-api-platform-types.md
 [license]: https://github.com/Stooa/Documentation/blob/main/DCOLICENSE
-[contribute]: https://github.com/Stooa/Documentation/blob/main/CONTRIBUTING
+[contribute]: https://github.com/Stooa/Documentation/blob/main/CONTRIBUTING.md
 [stooa]: https://github.com/Stooa/Stooa
 [api-platform]: https://api-platform.com/

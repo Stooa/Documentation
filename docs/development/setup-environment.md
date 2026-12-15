@@ -9,7 +9,7 @@ To run this project, you need to have:
 - [NPM](https://www.npmjs.com/)
 - [Mkcert](https://github.com/FiloSottile/mkcert)
 - [Docker](https://www.docker.com/)
-- [Docker compose](https://docs.docker.com/compose/cli-command/)
+- [Docker compose](https://docs.docker.com/compose/)
 
 ## How to run this project?
 

@@ -17,8 +17,8 @@ We use as reference the version used in [jitsi-meet](https://github.com/jitsi/ji
 **Where to get the link?** You can copy it from the [jitsi-meet](https://github.com/jitsi/jitsi-meet/blob/master/package.json) `package.json` or head to [lib-jitsi-meet repo releases](https://github.com/jitsi/lib-jitsi-meet/releases) and copy the .tgz link from the "Assets" in the release.
 
 Link should look like this:\
-https://github.com/jitsi/lib-jitsi-meet/releases/download/v1535.0.0%2Be6263e7c/lib-jitsi-meet.tgz
+https://github.com/jitsi/lib-jitsi-meet/releases/download/v2129.0.0%2Ba189bcad/lib-jitsi-meet.tgz
 
 ```json
-"lib-jitsi-meet": "https://github.com/jitsi/lib-jitsi-meet/releases/download/v1529.0.0%2B669dbcbb/lib-jitsi-meet.tgz",
+"lib-jitsi-meet": "https://github.com/jitsi/lib-jitsi-meet/releases/download/v2129.0.0%2Ba189bcad/lib-jitsi-meet.tgz",
 ```

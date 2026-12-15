@@ -92,7 +92,7 @@ By submitting code you are agree with the [DCO license][dco_license].
 
 To sign it you will only have to reply to your own PR to our lovely bot that you accept the License. Cool and lovely bots 🤖 .
 
-[issues]: https://github.com/Runroom/Stooa/issues
+[issues]: https://github.com/Stooa/Stooa/issues
 [issue_bug]: https://github.com/Stooa/Stooa/issues/new?assignees=&labels=bug%2Ctriage&template=BUG-REPORT.yml&title=%5BBug%5D%3A+
 [issue_feature]: https://github.com/Stooa/Stooa/issues/new?assignees=&labels=feature-request&template=FEATURE-REQUEST.yml&title=%5BFeature%5D%3A+
 [discussions]: https://github.com/Stooa/Stooa/discussions
